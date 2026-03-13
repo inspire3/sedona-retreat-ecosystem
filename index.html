@@ -1,0 +1,920 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sedona Retreat Ecosystem | Canyon Rose • Desert Rose • Quantum Consciousness</title>
+    <meta name="description" content="Premium wellness retreat ecosystem in Sedona, Arizona. Transformative experiences through biohacked technology, ancient wisdom, and modern luxury.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --sedona-red: #A0522D;
+            --sedona-rust: #8B4513;
+            --sedona-orange: #CD853F;
+            --sedona-gold: #DAA520;
+            --sedona-purple: #7B4A5C;
+            --sedona-sky: #4A6FA5;
+            --sand-light: #F5E6D3;
+            --sand-dark: #D4C5B9;
+            --text-dark: #2C2C2C;
+            --text-light: #F5F5F5;
+            --accent: #C85A54;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Trebuchet MS', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background: white;
+            overflow-x: hidden;
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(245, 230, 211, 0.98);
+            backdrop-filter: blur(10px);
+            padding: 20px 40px;
+            z-index: 1000;
+            border-bottom: 1px solid rgba(160, 82, 45, 0.2);
+        }
+
+        .nav-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--sedona-rust);
+            text-decoration: none;
+            letter-spacing: 1px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: var(--text-dark);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--sedona-rust);
+        }
+
+        .cta-button {
+            background: var(--sedona-rust);
+            color: white;
+            padding: 12px 28px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+
+        .cta-button:hover {
+            background: var(--accent);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(160, 82, 45, 0.3);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #D4C5B9 0%, #F5E6D3 50%, #DAA520 100%);
+            padding: 140px 40px 80px;
+            text-align: center;
+            margin-top: 60px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 20% 80%, rgba(200, 90, 84, 0.1) 0%, transparent 50%),
+                        radial-gradient(circle at 80% 20%, rgba(160, 82, 45, 0.1) 0%, transparent 50%);
+            pointer-events: none;
+        }
+
+        .hero-content {
+            max-width: 1000px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            color: var(--sedona-rust);
+            margin-bottom: 20px;
+            font-weight: 800;
+            letter-spacing: -1px;
+        }
+
+        .hero-tagline {
+            font-size: 1.3rem;
+            color: var(--sedona-purple);
+            margin-bottom: 30px;
+            font-weight: 500;
+        }
+
+        .hero-description {
+            font-size: 1.1rem;
+            color: var(--text-dark);
+            margin-bottom: 40px;
+            line-height: 1.8;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary, .btn-secondary {
+            padding: 16px 40px;
+            font-size: 1.05rem;
+            font-weight: 600;
+            border-radius: 50px;
+            text-decoration: none;
+            cursor: pointer;
+            border: none;
+            transition: all 0.3s;
+        }
+
+        .btn-primary {
+            background: var(--sedona-rust);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: var(--accent);
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(160, 82, 45, 0.3);
+        }
+
+        .btn-secondary {
+            background: white;
+            color: var(--sedona-rust);
+            border: 2px solid var(--sedona-rust);
+        }
+
+        .btn-secondary:hover {
+            background: var(--sedona-rust);
+            color: white;
+        }
+
+        /* Properties Section */
+        .properties {
+            max-width: 1400px;
+            margin: 100px auto;
+            padding: 0 40px;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 80px;
+        }
+
+        .section-header h2 {
+            font-size: 2.8rem;
+            color: var(--sedona-rust);
+            margin-bottom: 15px;
+        }
+
+        .section-header p {
+            font-size: 1.1rem;
+            color: #666;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .properties-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+            gap: 50px;
+            margin-bottom: 80px;
+        }
+
+        .property-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+            transition: all 0.4s;
+            border-top: 5px solid var(--sedona-orange);
+        }
+
+        .property-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 60px rgba(160, 82, 45, 0.15);
+        }
+
+        .property-image {
+            height: 280px;
+            background: linear-gradient(135deg, var(--sedona-gold) 0%, var(--sedona-orange) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 4rem;
+        }
+
+        .property-content {
+            padding: 40px;
+        }
+
+        .property-name {
+            font-size: 1.8rem;
+            color: var(--sedona-rust);
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+
+        .property-tagline {
+            font-size: 0.95rem;
+            color: var(--sedona-purple);
+            font-weight: 600;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .property-description {
+            color: #555;
+            margin-bottom: 25px;
+            line-height: 1.8;
+        }
+
+        .property-features {
+            list-style: none;
+            margin-bottom: 25px;
+        }
+
+        .property-features li {
+            padding: 8px 0;
+            color: #666;
+            border-bottom: 1px solid rgba(160, 82, 45, 0.1);
+        }
+
+        .property-features li:before {
+            content: '✓ ';
+            color: var(--accent);
+            font-weight: bold;
+            margin-right: 10px;
+        }
+
+        .property-features li:last-child {
+            border-bottom: none;
+        }
+
+        .property-pricing {
+            background: var(--sand-light);
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+        }
+
+        .price-label {
+            font-size: 0.85rem;
+            color: var(--sedona-purple);
+            text-transform: uppercase;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .price {
+            font-size: 1.6rem;
+            color: var(--sedona-rust);
+            font-weight: 700;
+        }
+
+        .property-btn {
+            width: 100%;
+            background: var(--sedona-rust);
+            color: white;
+            border: none;
+            padding: 14px;
+            border-radius: 8px;
+            font-size: 0.95rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .property-btn:hover {
+            background: var(--accent);
+        }
+
+        /* SQC Section */
+        .sqc-section {
+            background: linear-gradient(135deg, var(--sedona-purple) 0%, #5C3D51 100%);
+            color: white;
+            padding: 80px 40px;
+            margin: 80px 0;
+        }
+
+        .sqc-container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .sqc-section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .sqc-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .sqc-text h3 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            color: var(--sedona-gold);
+        }
+
+        .sqc-text p {
+            font-size: 1.05rem;
+            line-height: 1.8;
+            margin-bottom: 20px;
+            opacity: 0.95;
+        }
+
+        .sqc-highlights {
+            list-style: none;
+            margin: 30px 0;
+        }
+
+        .sqc-highlights li {
+            padding: 12px 0;
+            font-size: 1.05rem;
+            display: flex;
+            align-items: center;
+        }
+
+        .sqc-highlights li:before {
+            content: '◆';
+            color: var(--sedona-gold);
+            margin-right: 15px;
+            font-size: 1.2rem;
+        }
+
+        .founder-bio {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: 8px;
+            border-left: 4px solid var(--sedona-gold);
+        }
+
+        .founder-bio h4 {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            color: var(--sedona-gold);
+        }
+
+        .founder-bio p {
+            font-size: 0.95rem;
+            opacity: 0.9;
+        }
+
+        /* Technology Section */
+        .technology {
+            max-width: 1400px;
+            margin: 100px auto;
+            padding: 0 40px;
+        }
+
+        .tech-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+
+        .tech-box {
+            background: var(--sand-light);
+            padding: 35px;
+            border-radius: 12px;
+            text-align: center;
+            border-top: 4px solid var(--sedona-orange);
+            transition: all 0.3s;
+        }
+
+        .tech-box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(160, 82, 45, 0.1);
+        }
+
+        .tech-icon {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+
+        .tech-box h3 {
+            color: var(--sedona-rust);
+            margin-bottom: 12px;
+            font-size: 1.3rem;
+        }
+
+        .tech-box p {
+            color: #666;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        /* Experiences Section */
+        .experiences {
+            background: linear-gradient(135deg, #F5E6D3 0%, #FFF9F0 100%);
+            padding: 80px 40px;
+        }
+
+        .experiences-container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .experiences h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            color: var(--sedona-rust);
+            margin-bottom: 60px;
+        }
+
+        .experiences-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 40px;
+        }
+
+        .experience-item {
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s;
+        }
+
+        .experience-item:hover {
+            box-shadow: 0 15px 40px rgba(160, 82, 45, 0.1);
+        }
+
+        .experience-icon {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+
+        .experience-item h3 {
+            color: var(--sedona-rust);
+            margin-bottom: 12px;
+            font-size: 1.4rem;
+        }
+
+        .experience-item p {
+            color: #666;
+            line-height: 1.7;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(135deg, var(--sedona-rust) 0%, var(--accent) 100%);
+            color: white;
+            padding: 80px 40px;
+            text-align: center;
+        }
+
+        .cta-section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        .cta-section p {
+            font-size: 1.15rem;
+            margin-bottom: 35px;
+            opacity: 0.95;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .cta-btn {
+            padding: 16px 40px;
+            font-size: 1.05rem;
+            font-weight: 600;
+            border-radius: 50px;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .cta-btn-primary {
+            background: white;
+            color: var(--sedona-rust);
+        }
+
+        .cta-btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .cta-btn-secondary {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+
+        .cta-btn-secondary:hover {
+            background: white;
+            color: var(--sedona-rust);
+        }
+
+        /* Footer */
+        footer {
+            background: #2C2C2C;
+            color: white;
+            padding: 50px 40px;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-section h4 {
+            color: var(--sedona-gold);
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+        }
+
+        .footer-section p, .footer-section a {
+            font-size: 0.95rem;
+            color: #aaa;
+            text-decoration: none;
+            margin-bottom: 10px;
+            display: block;
+            transition: color 0.3s;
+        }
+
+        .footer-section a:hover {
+            color: var(--sedona-gold);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid #444;
+            padding-top: 30px;
+            text-align: center;
+            color: #888;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+
+            .nav-links {
+                gap: 20px;
+            }
+
+            .properties-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .sqc-content {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .btn-primary, .btn-secondary {
+                width: 100%;
+                max-width: 300px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <a href="#" class="logo">🌄 Sedona Retreat</a>
+            <div class="nav-links">
+                <a href="#properties">Properties</a>
+                <a href="#sqc">SQC</a>
+                <a href="#technology">Technology</a>
+                <a href="#experiences">Experiences</a>
+                <button class="cta-button">Reserve Now</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Sedona Retreat Ecosystem</h1>
+            <p class="hero-tagline">Transformation Through Technology & Ancient Wisdom</p>
+            <p class="hero-description">
+                Immerse yourself in premium wellness retreats in the heart of Sedona's sacred landscape. 
+                Experience transformative technologies, world-class instruction, and the power of community 
+                dedicated to consciousness elevation and physical optimization.
+            </p>
+            <div class="hero-buttons">
+                <a href="#properties" class="btn-primary">Explore Properties</a>
+                <a href="#sqc" class="btn-secondary">Learn About SQC</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Properties Section -->
+    <section id="properties" class="properties">
+        <div class="section-header">
+            <h2>Retreat Oases</h2>
+            <p>Two distinct properties designed for transformation, connection, and elevated living</p>
+        </div>
+
+        <div class="properties-grid">
+            <!-- Canyon Rose -->
+            <div class="property-card">
+                <div class="property-image">🏔️</div>
+                <div class="property-content">
+                    <div class="property-tagline">Luxury Retreat House</div>
+                    <h3 class="property-name">Canyon Rose</h3>
+                    <p class="property-description">
+                        A sanctuary nestled in Oak Creek Canyon with 5 luxury bedrooms, premium wellness technology, 
+                        and stunning natural views. Perfect for private retreats, transformational gatherings, and 
+                        small group experiences.
+                    </p>
+                    <ul class="property-features">
+                        <li>5 Luxury Bedrooms (sleeps 10+)</li>
+                        <li>Biophotonic Light Bed Technology</li>
+                        <li>Infrared Sauna & Soaking Tub</li>
+                        <li>Private Hot Tub & Verandas</li>
+                        <li>Stunning Canyon Views</li>
+                        <li>Organic Grass Lawn</li>
+                    </ul>
+                    <div class="property-pricing">
+                        <div class="price-label">Off-Season</div>
+                        <div class="price">$1,800–$2,100/night</div>
+                    </div>
+                    <button class="property-btn">Reserve Canyon Rose</button>
+                </div>
+            </div>
+
+            <!-- Desert Rose -->
+            <div class="property-card">
+                <div class="property-image">🌹</div>
+                <div class="property-content">
+                    <div class="property-tagline">Intimate Retreat House</div>
+                    <h3 class="property-name">Desert Rose</h3>
+                    <p class="property-description">
+                        A beautifully renovated retreat space ideal for workshops, day gatherings, and intimate 
+                        retreats. Features a pool, dance floor, farm animals, and spaces for up to 50 guests. 
+                        Also home to our summer consciousness programs.
+                    </p>
+                    <ul class="property-features">
+                        <li>Multi-Purpose Gathering Space</li>
+                        <li>Swimming Pool & Dance Floor</li>
+                        <li>Farm Animals & Fruit Trees</li>
+                        <li>Fire-Pit & Community Space</li>
+                        <li>Capacity for Day Events (50 guests)</li>
+                        <li>Overnight Accommodations</li>
+                    </ul>
+                    <div class="property-pricing">
+                        <div class="price-label">Overnight Retreat</div>
+                        <div class="price">$1,300/night</div>
+                    </div>
+                    <button class="property-btn">Reserve Desert Rose</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SQC Section -->
+    <section id="sqc" class="sqc-section">
+        <div class="sqc-container">
+            <h2>Sedona Quantum Consciousness</h2>
+            <div class="sqc-content">
+                <div class="sqc-text">
+                    <h3>Transform Your Consciousness</h3>
+                    <p>
+                        Sedona Quantum Consciousness brings together cutting-edge science and ancient wisdom 
+                        to create transformative experiences that elevate your physical, mental, emotional, 
+                        energetic, and spiritual dimensions.
+                    </p>
+                    <ul class="sqc-highlights">
+                        <li>Applied Breathing Sciences</li>
+                        <li>Metabolic & Physical Optimization</li>
+                        <li>Ancestral Health Practices</li>
+                        <li>Meditation & Spiritual Attunement</li>
+                        <li>Corporate Wellness Programs</li>
+                        <li>Private Coaching & Immersions</li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="founder-bio">
+                        <h4>Mark Zimzak — Founder & Lead Instructor</h4>
+                        <p>
+                            MS in Applied Breathing Sciences | 10+ years as Breathing & Ancestral Health Practitioner | 
+                            10+ years Corporate Wellness Director | 14,444+ hours of meditation and prayer under 
+                            the Sri Ram Chandra Consciousness lineage
+                        </p>
+                        <p style="margin-top: 15px;">
+                            Mark brings two decades of integrative wisdom, translating cutting-edge neuroscience 
+                            with ancestral practices to help you maximize your health-span, mental clarity, 
+                            and spiritual attunement.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Section -->
+    <section id="technology" class="technology">
+        <div class="section-header">
+            <h2>Transformation Technology</h2>
+            <p>Premium biohacking tools designed to optimize your nervous system and accelerate consciousness expansion</p>
+        </div>
+
+        <div class="tech-grid">
+            <div class="tech-box">
+                <div class="tech-icon">💡</div>
+                <h3>Biophotonic Light Bed</h3>
+                <p>Cellular regeneration, anti-aging, pain relief, mitochondrial upregulation, and brain nootropic benefits through advanced light therapy.</p>
+            </div>
+
+            <div class="tech-box">
+                <div class="tech-icon">💨</div>
+                <h3>Negative Ion Generators</h3>
+                <p>Reduce oxidative stress and toxic load with air smackers that create waterfall-like negative ion environments in every bedroom.</p>
+            </div>
+
+            <div class="tech-box">
+                <div class="tech-icon">🔥</div>
+                <h3>Infrared Sauna</h3>
+                <p>Heavy metal detoxification, mitochondrial boost, and nervous system relaxation through far-infrared heat technology.</p>
+            </div>
+
+            <div class="tech-box">
+                <div class="tech-icon">💧</div>
+                <h3>Enhanced Water Systems</h3>
+                <p>Reverse osmosis purification with frequency enhancement for optimal hydration, energy, and cellular support.</p>
+            </div>
+
+            <div class="tech-box">
+                <div class="tech-icon">💆</div>
+                <h3>Rezimax Massage Therapy</h3>
+                <p>Targeted relief for headaches, TMJ, knee pain, muscle soreness, and deep relaxation through advanced massage systems.</p>
+            </div>
+
+            <div class="tech-box">
+                <div class="tech-icon">✨</div>
+                <h3>Consciousness Expansion Beds</h3>
+                <p>Cell-Well Ascension technology designed to support expanded consciousness states and energetic recalibration.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experiences Section -->
+    <section id="experiences" class="experiences">
+        <div class="experiences-container">
+            <h2>Curated Experiences</h2>
+
+            <div class="experiences-grid">
+                <div class="experience-item">
+                    <div class="experience-icon">🧘</div>
+                    <h3>Private Retreats</h3>
+                    <p>Multi-day immersions designed for groups, families, or individuals seeking deep transformation in an intimate setting with world-class instruction.</p>
+                </div>
+
+                <div class="experience-item">
+                    <div class="experience-icon">👥</div>
+                    <h3>Group Workshops</h3>
+                    <p>Day and evening workshops led by SQC instructors covering breathing science, consciousness expansion, ancestral health, and spiritual practices.</p>
+                </div>
+
+                <div class="experience-item">
+                    <div class="experience-icon">🌿</div>
+                    <h3>Summer Programs</h3>
+                    <p>Multi-generational consciousness education programs featuring arts, nature connection, yoga, gardening, and hands-on learning for all ages.</p>
+                </div>
+
+                <div class="experience-item">
+                    <div class="experience-icon">🎓</div>
+                    <h3>Certification Trainings</h3>
+                    <p>Advanced practitioner trainings in applied breathing sciences, consciousness facilitation, and ancestral health coaching methodologies.</p>
+                </div>
+
+                <div class="experience-item">
+                    <div class="experience-icon">🤝</div>
+                    <h3>Corporate Wellness</h3>
+                    <p>Tailored team transformation programs designed to elevate organizational consciousness, resilience, and collective performance.</p>
+                </div>
+
+                <div class="experience-item">
+                    <div class="experience-icon">🎭</div>
+                    <h3>Community Events</h3>
+                    <p>Seasonal celebrations, sound baths, dance gatherings, and healing ceremonies that weave consciousness with joy and community connection.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <h2>Begin Your Transformation</h2>
+        <p>
+            Join a community dedicated to consciousness elevation, physical optimization, and the creation 
+            of a more awakened world. Your retreat awaits.
+        </p>
+        <div class="cta-buttons">
+            <button class="cta-btn cta-btn-primary">Reserve Your Retreat</button>
+            <button class="cta-btn cta-btn-secondary">Learn More</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>🌄 Sedona Retreat</h4>
+                <p>Premium wellness retreats combining transformative technology with ancient wisdom in Sedona, Arizona.</p>
+            </div>
+
+            <div class="footer-section">
+                <h4>Properties</h4>
+                <a href="#">Canyon Rose</a>
+                <a href="#">Desert Rose</a>
+                <a href="#">Book a Retreat</a>
+                <a href="#">Group Events</a>
+            </div>
+
+            <div class="footer-section">
+                <h4>Sedona QC</h4>
+                <a href="#">About Mark Z</a>
+                <a href="#">Courses & Trainings</a>
+                <a href="#">Workshop Schedule</a>
+                <a href="#">Community</a>
+            </div>
+
+            <div class="footer-section">
+                <h4>Connect</h4>
+                <a href="#">Instagram</a>
+                <a href="#">Email</a>
+                <a href="#">Phone: 925-699-9400</a>
+                <a href="#">Contact Form</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Sedona Retreat Ecosystem. All rights reserved. | Committed to consciousness, community, and transformation.</p>
+        </div>
+    </footer>
+</body>
+</html>
